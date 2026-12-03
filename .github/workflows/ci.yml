@@ -57,7 +57,7 @@ jobs:
             pac:
               - 'tools/policy-as-code/**'
             conventional_commits:
-              - 'tools/conventional-commits/respository-ruleset/**'
+              - 'tools/conventional-commits/repository-ruleset/**'
             sbom_aggregation:
               - 'tools/sbom-aggregation/**'
 
@@ -213,7 +213,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install --only-binary :all: --require-hashes -r tools/conventional-commits/respository-ruleset/requirements.txt
+          pip install --only-binary :all: --require-hashes -r tools/conventional-commits/repository-ruleset/requirements.txt
 
       - name: Run Tests
         run: |
@@ -221,7 +221,7 @@ jobs:
           mkdir -p test-results
 
           pytest --junitxml=test-results/test-results-conventional-commits.xml \
-                 -- tools/conventional-commits/respository-ruleset/test_commit_regex.py 
+                 -- tools/conventional-commits/repository-ruleset/test_commit_regex.py
 
       - name: Upload test reports
         if: success() || failure()
