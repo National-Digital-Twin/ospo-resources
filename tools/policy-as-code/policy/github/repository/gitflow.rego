@@ -4,7 +4,7 @@
 
 # METADATA
 # organizations:
-# - National Digital Twin Programme
+#   - National Digital Twin Programme
 # title: GitFlow Develop Branch Policy
 # description: Require repositories using main as their default branch to have a develop branch, unless centrally exempted.
 package github.repository
