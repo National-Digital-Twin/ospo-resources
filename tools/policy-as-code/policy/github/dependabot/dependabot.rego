@@ -4,7 +4,7 @@
 
 # METADATA
 # organizations:
-# - National Digital Twin Programme
+#   - National Digital Twin Programme
 # title: Dependabot Git Flow Target Branch Policy
 # description: Require GitHub Actions updates to omit target-branch, and all other ecosystem updates to target 'develop' in Git Flow repositories
 package github.dependabot
